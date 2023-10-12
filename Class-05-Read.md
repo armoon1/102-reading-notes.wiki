@@ -1,9 +1,18 @@
 [Linux command line for beginner](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview){:target="_blank"}: Read parts 1-3. The rest is a how-to guide; skim as time allows.
 
 ### Explain the terms "shell", "terminal", "cli", and "command prompt". Why are these still used today, when we have graphical interfaces?
+-They are the terms used for linux command line which is a text interface. 
 
 ### What are the commands to change directories, list the file's contents and rename/move files?
+- cd
+- ls
+- mv
 
 ### What are relative and absolute paths? What is special about starting with a ~ (tilde) or a '/' character in the path?
- 
+- absolute path is exact location of files from the root and shown by /
+- relative path is the location of file or directory related to current working directory
+- When a path starts with a tilde (~), it represents a shorthand notation for a user's home directory. For example, "~username" refers to the home directory of the specified user, where "username" is the actual username. (source: https://chat.openai.com/c/b51f21b2-03be-409a-8801-10127fabf188)
+- / shows the absolute path of directory and means file rooted from the top of the system
+
+
 ### Explain what Linux is, using anything except English.
